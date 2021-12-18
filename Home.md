@@ -1,1 +1,1 @@
-Welcome to the verbose-octo-tribble wiki!
+Hebrew Henchmen crypto academy will be selecting multiple organizations in the community. We will be creating tokens building Finance pool and financing businesses to rebuild in our neighborhood to secure our economy.
